@@ -1,8 +1,8 @@
 {
   "name": "my-portfolio",
   "version": "1.0.0",
-  "description": "",
-  "keywords": [],
+  "description": "Personal portfolio of Aravindhan B — Data Analyst, Marketing BI (SQL, Power BI, Tableau) & Technical SEO / AEO-GEO",
+  "keywords": ["portfolio", "data-analyst", "power-bi", "tableau", "sql", "seo", "marketing-analytics", "react"],
   "main": "src/index.js",
   "dependencies": {
     "@material-ui/core": "4.12.3",
