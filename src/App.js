@@ -86,11 +86,8 @@ export default function App() {
                   <a className="btn btn-primary" href={PROFILE.resumes.dataAnalyst} target="_blank" rel="noopener noreferrer">
                     Data Analyst Resume ↗
                   </a>
-                  <a className="btn btn-secondary" href={PROFILE.resumes.seoTech} target="_blank" rel="noopener noreferrer">
-                    SEO / AEO Resume ↗
-                  </a>
                   <a className="btn btn-secondary" href="#clinics">
-                    Explore 160+ Clinics
+                    Explore Clinic Portfolio
                   </a>
                   <a className="btn btn-secondary" href="#contact">
                     Contact Me
