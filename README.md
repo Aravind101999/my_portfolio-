@@ -52,7 +52,7 @@
 | Horeca Store — Dubai, UAE | Sportskeeda — MLB Coverage | Sportskeeda — NFL Coverage |
 | :---: | :---: | :---: |
 | <a href="https://www.horecastore.ae"><img src="./public/thumbnails/horecastore.png" alt="Horeca Store" width="280" /></a> | <a href="https://www.sportskeeda.com/baseball"><img src="./public/thumbnails/sportskeeda-mlb.png" alt="Sportskeeda MLB" width="280" /></a> | <a href="https://www.sportskeeda.com/nfl"><img src="./public/thumbnails/sportskeeda-nfl.png" alt="Sportskeeda NFL" width="280" /></a> |
-| **Marketing Analyst** · Power BI & B2B SEO | **SEO & BI Analyst** · Tableau & Editorial SEO | **SEO & BI Analyst** · Tableau & News SEO |
+| **SEO & BI Analyst** · Power BI & B2B SEO | **SEO & BI Analyst** · Tableau & Editorial SEO | **SEO & BI Analyst** · Tableau & News SEO |
 | Power Query + Star Schema KPIs across **16,000+ SKUs** | Relationships & table calculations (**+120% traffic**) | High-volume tracking across **50+ daily articles** |
 
 ---

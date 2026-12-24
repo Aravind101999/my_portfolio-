@@ -29,7 +29,7 @@ export const FEATURED_WEBSITES = [
   {
     id: "horeca",
     title: "Horeca Store — Dubai, UAE",
-    role: "Marketing Analyst · Power BI & B2B SEO",
+    role: "SEO & BI Analyst · Power BI & B2B SEO",
     period: "Jun 2025 – Oct 2025",
     url: "https://www.horecastore.ae",
     thumbnail: "/thumbnails/horecastore.png",
@@ -86,7 +86,7 @@ export const EXPERIENCE = [
     ],
   },
   {
-    role: "Marketing Analyst",
+    role: "SEO & BI Analyst",
     company: "Horeca Store",
     location: "Dubai, UAE (Remote)",
     period: "Jun 2025 – Oct 2025",
