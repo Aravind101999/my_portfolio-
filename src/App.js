@@ -270,7 +270,7 @@ export default function App() {
                 <p className="eyebrow">Let's Connect</p>
                 <h2 className="section-title">Ready to Join Immediately</h2>
                 <p className="section-desc">
-                  Open to Data Analyst, Marketing BI Analyst, SEO Analyst, and Technical SEO / AEO-GEO roles — Remote, Bengaluru, or Chennai.
+                  Open to Data Analyst and BI Analyst roles — Remote or Open to Relocation across India.
                 </p>
               </div>
             </div>
