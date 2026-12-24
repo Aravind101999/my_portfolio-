@@ -69,20 +69,20 @@ export const FEATURED_WEBSITES = [
 
 export const EXPERIENCE = [
   {
-    role: "Marketing BI Analyst",
+    role: "Data Analyst",
     company: "CloudHospital Inc.",
     location: "Seoul, South Korea",
     period: "Oct 2025 – Present",
     badge: "SQL · Power BI · Multi-Engine SEO/AEO",
     website: "https://www.icloudhospital.com",
     highlights: [
-      "Built Power BI KPI and target-tracking dashboards for 185+ Korean clinic sites using Power Query and Star Schema models for quarterly multilingual growth reviews.",
-      "Tracked whether patient consultations and inquiries grew pre- vs. post-update across WhatsApp, LINE, WeChat, and form events using DAX, Row-Level Security (RLS), and scheduled refreshes.",
-      "Wrote MySQL queries with joins, CTEs, and window functions to rank top-viewed specialty and treatment pages and automate leadership summaries.",
-      "Cleaned and reconciled cross-clinic datasets in SQL to catch duplicate URLs, orphaned pages, and naming mismatches before KPI reporting.",
-      "Maintained reusable SQL views for recurring dashboards, delivering weekly and quarterly Agile sprint requests with stakeholder documentation.",
-      "Monitored search visibility and indexing across Google, Bing, Naver, and Yandex, linking Screaming Frog audits, AEO regex mining, and schema data to growth views.",
-      "Automated reporting validation and CMS/social data workflows using Claude Code, Google Antigravity, and MCP integrations across 185+ hospital and clinic sites.",
+      "Built Power BI KPI & target-tracking dashboards for 185+ Korean clinic websites using Power Query ETL and Star Schema models, enabling weekly ops monitoring and quarterly multilingual growth reviews.",
+      "Tracked patient-inquiry funnel performance pre- vs. post-website optimization across WhatsApp, LINE, WeChat, and form submissions using DAX measures (YoY/QoQ variance, target attainment), Row-Level Security (RLS), and scheduled refreshes.",
+      "Wrote SQL (MySQL) queries using joins (with row-grain checks), CTEs, window functions (ROW_NUMBER, RANK, LAG/LEAD), and CASE WHEN logic to rank top-viewed specialty and treatment pages by language market.",
+      "Executed SQL data cleaning and reconciliation across cross-clinic datasets—catching duplicate URLs, orphaned pages, NULL gaps, and naming mismatches before KPI reporting.",
+      "Maintained reusable SQL views and delivered ad-hoc root-cause analyses, Agile sprint requests, and stakeholder documentation for internal growth and client-success teams.",
+      "Linked multi-engine search visibility (Google, Bing, Naver, Yandex) with GA4/GSC, Screaming Frog crawl audits, and AEO regex analysis to explain traffic-to-inquiry shifts across clinics.",
+      "Streamlined reporting validation and CMS/social tracking checks using Claude Code, Google Antigravity, and MCP integrations across 185+ hospital and clinic properties.",
     ],
   },
   {

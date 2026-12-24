@@ -179,7 +179,7 @@ export default function App() {
                 <p className="eyebrow">Career Journey</p>
                 <h2 className="section-title">Work Experience</h2>
                 <p className="section-desc">
-                  Structured cleanly across Marketing BI (SQL + Power BI at CloudHospital), B2B E-Commerce (Power BI at Horeca Store), and Sports Publishing (Tableau at Sportskeeda).
+                  Structured cleanly across Healthcare SaaS (SQL + Power BI at CloudHospital), B2B E-Commerce (Power BI at Horeca Store), and Sports Publishing (Tableau at Sportskeeda).
                 </p>
               </div>
             </div>
